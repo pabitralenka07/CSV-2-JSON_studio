@@ -68,6 +68,8 @@ Most converters wrap `csv`, `json`, or `pandas`. This project implements its own
 
 ## 📸 Demo
 
+![CSV-2-JSON Studio Desktop GUI](docs/screenshots/csv2json-studio-dark.jpg)
+
 Quick example using the built-in sample dataset (`Load Sample` in GUI or `csv2json` in CLI):
 
 **Input CSV**
@@ -112,6 +114,9 @@ CSV-2-JSON_studio/
 ├── file_ops.py              # Safe UTF-8 / UTF-8-BOM local file read/write helpers
 ├── tests/                   # Automated unittest suite
 │   └── test_converter.py    # Unit tests for parsers, validation, file I/O, CLI, and GUI
+├── docs/                    # Documentation assets
+│   └── screenshots/
+│       └── csv2json-studio-dark.jpg  # Desktop GUI screenshot (Dark Mode)
 ├── .gitignore               # Git ignore rules for macOS and Python cache artifacts
 ├── LICENSE                  # MIT License
 └── README.md                # Project documentation
@@ -245,7 +250,7 @@ minified = prettify_json(json_res.text, indent=None)
 
 - [x] Add `LICENSE` file (MIT)
 - [ ] Add GitHub Actions CI workflow for automated test runs
-- [ ] Add live GUI screenshots and GIF walkthrough under `docs/screenshots/`
+- [x] Add live GUI screenshots under `docs/screenshots/`
 - [ ] Export parsed table preview directly to `.tsv` or Markdown tables
 - [ ] Optional drag-and-drop file loading in the desktop GUI
 - [ ] Optional standalone executable packaging (e.g., PyInstaller) for non-Python users
